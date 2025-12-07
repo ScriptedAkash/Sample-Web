@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechReview - Write Review</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <div class="header-container">
+            <h1 class="logo">TechReview</h1>
+            <nav class="navbar">
+                <button class="nav-btn" onclick="window.location.href='index.html'">Home</button>
+                <button class="nav-btn" onclick="window.location.href='products.html'">Products</button>
+                <button class="nav-btn" onclick="window.location.href='write-review.html'">Write Review</button>
+                <button class="nav-btn" onclick="window.location.href='categories.html'">Categories</button>
+                <button class="nav-btn" onclick="window.location.href='about.html'">About</button>
+                <button class="nav-btn" onclick="window.location.href='contact.html'">Contact</button>
+                <button class="nav-btn login-btn" onclick="window.location.href='login.html'">Login</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="write-review-section">
+            <h2>Write a Review</h2>
+            <p class="section-subtitle">Share your experience with a tech product, app, or website</p>
+            
+            <div class="review-form-container">
+                <form id="reviewForm" class="review-form">
+                    <div class="form-group">
+                        <label for="productName">Product/App/Website Name:</label>
+                        <input type="text" id="productName" name="productName" placeholder="e.g., Spotify, Netflix, GitHub" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="productType">Type:</label>
+                        <select id="productType" name="productType" required>
+                            <option value="">Select type...</option>
+                            <option value="app">Mobile App</option>
+                            <option value="website">Website</option>
+                            <option value="desktop">Desktop Application</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="rating">Rating:</label>
+                        <div class="rating-input">
+                            <span class="star-rating">
+                                <input type="radio" name="rating" id="star5" value="5">
+                                <label for="star5">⭐</label>
+                                <input type="radio" name="rating" id="star4" value="4">
+                                <label for="star4">⭐</label>
+                                <input type="radio" name="rating" id="star3" value="3">
+                                <label for="star3">⭐</label>
+                                <input type="radio" name="rating" id="star2" value="2">
+                                <label for="star2">⭐</label>
+                                <input type="radio" name="rating" id="star1" value="1">
+                                <label for="star1">⭐</label>
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reviewText">Your Review:</label>
+                        <textarea id="reviewText" name="reviewText" rows="8" placeholder="Write your detailed review here..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reviewerName">Your Name:</label>
+                        <input type="text" id="reviewerName" name="reviewerName" placeholder="Enter your name" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Submit Review</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 TechReview. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

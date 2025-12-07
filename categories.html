@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechReview - Categories</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <div class="header-container">
+            <h1 class="logo">TechReview</h1>
+            <nav class="navbar">
+                <button class="nav-btn" onclick="window.location.href='index.html'">Home</button>
+                <button class="nav-btn" onclick="window.location.href='products.html'">Products</button>
+                <button class="nav-btn" onclick="window.location.href='write-review.html'">Write Review</button>
+                <button class="nav-btn" onclick="window.location.href='categories.html'">Categories</button>
+                <button class="nav-btn" onclick="window.location.href='about.html'">About</button>
+                <button class="nav-btn" onclick="window.location.href='contact.html'">Contact</button>
+                <button class="nav-btn login-btn" onclick="window.location.href='login.html'">Login</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="categories-section">
+            <h2>Browse by Category</h2>
+            <p class="section-subtitle">Find reviews for products in your favorite category</p>
+            
+            <div class="categories-grid">
+                <div class="category-card" onclick="window.location.href='products.html'">
+                    <h3>🎵 Music & Audio</h3>
+                    <p>Streaming services, music players, podcast apps</p>
+                    <span class="category-count">234 products</span>
+                </div>
+                
+                <div class="category-card" onclick="window.location.href='products.html'">
+                    <h3>📺 Streaming & Video</h3>
+                    <p>Video streaming platforms, video players</p>
+                    <span class="category-count">189 products</span>
+                </div>
+                
+                <div class="category-card" onclick="window.location.href='products.html'">
+                    <h3>💼 Productivity</h3>
+                    <p>Task managers, note-taking apps, calendars</p>
+                    <span class="category-count">312 products</span>
+                </div>
+                
+                <div class="category-card" onclick="window.location.href='products.html'">
+                    <h3>💻 Development Tools</h3>
+                    <p>Code editors, version control, APIs</p>
+                    <span class="category-count">156 products</span>
+                </div>
+                
+                <div class="category-card" onclick="window.location.href='products.html'">
+                    <h3>🎨 Design & Creative</h3>
+                    <p>Design tools, photo editors, creative apps</p>
+                    <span class="category-count">198 products</span>
+                </div>
+                
+                <div class="category-card" onclick="window.location.href='products.html'">
+                    <h3>💬 Communication</h3>
+                    <p>Messaging apps, video calls, social media</p>
+                    <span class="category-count">267 products</span>
+                </div>
+                
+                <div class="category-card" onclick="window.location.href='products.html'">
+                    <h3>🛒 E-Commerce</h3>
+                    <p>Online shopping platforms, payment apps</p>
+                    <span class="category-count">145 products</span>
+                </div>
+                
+                <div class="category-card" onclick="window.location.href='products.html'">
+                    <h3>🎮 Gaming</h3>
+                    <p>Gaming platforms, game launchers</p>
+                    <span class="category-count">178 products</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 TechReview. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
